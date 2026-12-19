@@ -1,0 +1,3 @@
+ollama>=0.4
+chromadb
+pypdf
